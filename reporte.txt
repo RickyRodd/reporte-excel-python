@@ -1,0 +1,5 @@
+===========================
+     REPORTE DE VENTAS     
+===========================
+Total ventas: $1800000
+Mejor cliente: Juan ($1000000)
